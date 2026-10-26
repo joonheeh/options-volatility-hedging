@@ -1,0 +1,15 @@
+test_aging_during_scan_triggers_second_sweep (__main__.FixTests.test_aging_during_scan_triggers_second_sweep) ... ok
+test_bounded_refresh (__main__.FixTests.test_bounded_refresh) ... ok
+test_install_and_no_reset_after_new_receipt (__main__.FixTests.test_install_and_no_reset_after_new_receipt) ... ok
+test_near_expiry_refreshed_early (__main__.FixTests.test_near_expiry_refreshed_early) ... ok
+test_six_hour_boundary_unchanged (__main__.FixTests.test_six_hour_boundary_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.571s
+
+OK
+Freshness fix installed. Existing estimates and zero-request ledger preserved. No API calls.
+Original files backed up under outputs/evaluation_v22_options/freshness_fix_backup
+Freshness fix installed. Existing estimates and zero-request ledger preserved. No API calls.
+Original files backed up under outputs/evaluation_v22_options/freshness_fix_backup
+Fix already installed; current receipts left unchanged.
