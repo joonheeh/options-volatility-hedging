@@ -1,0 +1,9 @@
+work/
+outputs/
+*.dbn
+*.zip
+*.gz
+__pycache__/
+*.pyc
+.venv/
+.env

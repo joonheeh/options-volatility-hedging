@@ -1,0 +1,22 @@
+[
+  {
+    "archive": "Options_V2_Definitions_2026-10-09.zip",
+    "sha256": "885369782713d5b454be7175e6043d721a2d5efc83a9a2b539108ec5e565b81c"
+  },
+  {
+    "archive": "Options_V21_Entry_Discovery_2026-10-13.zip",
+    "sha256": "bdded01c7d192f0f7b2f28b4d9e94c8dd6870c33af07aa94518c6cb868b2e4cb"
+  },
+  {
+    "archive": "Options_V22_Expansion_Preflight_2026-10-14.zip",
+    "sha256": "468adff103869fa9f713ed169986f1f7ac59551db9046c8d4fa63d0486786ad1"
+  },
+  {
+    "archive": "Options_V22_Discovery_2026-10-16.zip",
+    "sha256": "ff99261e66b8845898542853f308d0af417572b014d6f08f2b9ac138df8b3de8"
+  },
+  {
+    "archive": "Options_V22_Futures_2026-10-16.zip",
+    "sha256": "e1a0c72ec2663ae53a0a460c558b1602681ad109858565239eb95e69d42bf55a"
+  }
+]

@@ -1,5 +1,21 @@
 # Options volatility fitting and hedging
 
+## Completed evaluation — 6 November 2026
+
+The historical v2.2 evaluation and forensic audit are complete. Start with [reproduction instructions](research/v22/README.md) and the [research note](research/v22/RESEARCH_NOTE.md).
+
+- 775/775 option batches processed; 23 retained windows, 138 dates.
+- Primary coverage gate failed for +5% calls; no confirmatory aggregate model winner is claimed.
+- SSVI improves price fit; sticky-strike results are close to own-IV. The descriptive sticky-log-moneyness advantage reverses without one April 2025 window.
+- Essential source, tests and offline reproduction/audit scripts are in `research/v22/`.
+- Exact empirical reproduction also requires the separately retained completed review ZIP; downloaded market data and recovery snapshots are not stored here.
+
+## Original foundations (historical documentation)
+
+The following September 2026 status is retained as historical context and is superseded by the completed evaluation above.
+
+# Options volatility fitting and hedging
+
 Status: **synthetic foundations implemented; historical data gate blocked**.
 Prepared 30 September 2026. No market findings, profitability claim or data purchase.
 
@@ -47,3 +63,4 @@ Use only one underlying-future group per fitted surface. Contract prices are ind
 No scheduled/background job is running. Progress resumes when a run is initiated. The next required input is an account-side metadata estimate or usable historical sample; an API key should remain in the user's own environment.
 
 This is AI-assisted research code for inspection and extension. Independently work through the derivation note and hand ledger before presenting the implementation as a project you can defend.
+
