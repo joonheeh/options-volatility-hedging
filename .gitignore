@@ -21,3 +21,9 @@ outputs/
 *.zip
 # Machine-specific files
 .DS_Store
+
+# Offline research workspaces and credentials
+work/
+.env
+.env.*
+

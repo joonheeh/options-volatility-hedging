@@ -1,0 +1,13 @@
+{
+  "review_zip": "evaluation_v22_options_review 8.zip",
+  "sha256": "1cc8ef3ff40cabb09cb116e21f0397b6bf5b5e6927f2b84c94f82a5f5bdb8426",
+  "library_file_id": "libfile_7e21989f29148191b08490f3ef8ebe82",
+  "contains": [
+    "frozen source/evidence",
+    "775 compact quote exports",
+    "receipts",
+    "fits",
+    "analysis results"
+  ],
+  "excluded_from_git": true
+}
